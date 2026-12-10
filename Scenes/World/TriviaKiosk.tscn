@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://br01tulb32b1l"]
+
+[ext_resource type="Script" uid="uid://cr48sdvu1g6hb" path="res://Scripts/World/TriviaKiosk.cs" id="1_dovkg"]
+[ext_resource type="Texture2D" uid="uid://c3ib3djjjnswb" path="res://Tilesets/basictiles.png" id="2_ltyhb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ltxwa"]
+size = Vector2(16, 16)
+
+[node name="TriviaKiosk" type="Area2D" unique_id=1441968638]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_dovkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1164782586]
+texture = ExtResource("2_ltyhb")
+region_enabled = true
+region_rect = Rect2(48, 128, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=168529027]
+shape = SubResource("RectangleShape2D_ltxwa")

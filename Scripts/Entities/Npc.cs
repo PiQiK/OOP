@@ -13,7 +13,7 @@ public partial class Npc : Character, IInteractable
     public override void _Ready()
     {
         var data = DialogueManager.Instance?.GetNpcData(NpcId);
-        if ( data != null )
+        if (data != null)
         {
             SetDisplayName(data.Name);
         }

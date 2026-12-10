@@ -1,0 +1,38 @@
+[
+  {
+    "id": "task_welcome_guard",
+    "title": "Campus Check-In",
+    "description": "Talk to Kuya Guard at the USC-TC Main Portal.",
+    "objectiveType": "talk",
+    "targetId": "portal_guard",
+    "xpReward": 50,
+    "autoStart": true
+  },
+  {
+    "id": "task_explore_bunzel",
+    "title": "Uphill Trek to Bunzel",
+    "description": "Walk uphill and discover the Bunzel Building.",
+    "objectiveType": "visit",
+    "targetId": "bunzel_building",
+    "xpReward": 100,
+    "autoStart": false
+  },
+  {
+    "id": "task_find_lace",
+    "title": "Lost Carolinian Gear",
+    "description": "Find and collect the lost USC ID Lace on campus.",
+    "objectiveType": "collect",
+    "targetId": "usc_id_lace",
+    "xpReward": 120,
+    "autoStart": false
+  },
+  {
+    "id": "task_campus_trivia",
+    "title": "Carolinian Scholar",
+    "description": "Answer the USC Founding trivia correctly at a Trivia Kiosk.",
+    "objectiveType": "trivia",
+    "targetId": "trivia_usc_motto",
+    "xpReward": 150,
+    "autoStart": true
+  }
+]

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://c2int53hid8xg"]
+
+[ext_resource type="Script" uid="uid://dy627ru056mns" path="res://Scripts/UI/TriviaPanel.cs" id="1_xa0bb"]
+
+[node name="TriviaPanel" type="CanvasLayer" unique_id=1677033428]
+layer = 2
+script = ExtResource("1_xa0bb")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=888501998]
+custom_minimum_size = Vector2(560, 360)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -180.0
+offset_right = 280.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=224627494]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=148942608]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="QuestionLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1445816747]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="OptionsBox" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=105056462]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Option0" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/OptionsBox" unique_id=1236950257]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Option1" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/OptionsBox" unique_id=1023427937]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Option2" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/OptionsBox" unique_id=713824642]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Option3" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/OptionsBox" unique_id=1981530465]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="FeedbackLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=2093370818]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="CloseButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=937891384]
+layout_mode = 2
+text = "Close"

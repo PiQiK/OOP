@@ -10,8 +10,8 @@ public partial class DialogueManager : Node
 {
     public static DialogueManager Instance { get; private set; }
 
-    public event Action<string,string> OnDialogueLineChanged;
-    public event Action OnDialogueEnded;
+    public event Action<string, string> OnDialogueLineChanged;
+    public event Action<string> OnDialogueEnded;
 
     private readonly Dictionary<string, NpcData> _npcDatabase = new();
     private NpcData _activeNpc;
@@ -27,24 +27,23 @@ public partial class DialogueManager : Node
 
     private void LoadNpcData(string filePath)
     {
-        if( !FileAccess.FileExists(filePath) ){
+        if (!Godot.FileAccess.FileExists(filePath))
+        {
             GD.PushError($"NPC data file not found at: {filePath}");
             return;
         }
 
-        string json = FileAccess.GetFileAsString(filePath);
+        string json = Godot.FileAccess.GetFileAsString(filePath);
         var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         var npcList = JsonSerializer.Deserialize<List<NpcData>>(json, options);
 
         if (npcList == null) return;
 
         _npcDatabase.Clear();
-        foreach ( var npc in npcList )
+        foreach (var npc in npcList)
         {
             _npcDatabase[npc.Id] = npc;
         }
-
-        GD.Print($"Loaded {_npcDatabase.Count} NPCs from JSON.");
     }
 
     public NpcData GetNpcData(string npcId)
@@ -55,7 +54,7 @@ public partial class DialogueManager : Node
     public void StartDialogue(string npcId)
     {
         var data = GetNpcData(npcId);
-        if( data == null || data.Dialogues.Count == 0)
+        if (data == null || data.Dialogues.Count == 0)
         {
             GD.PushWarning($"No dialogue found for NPC ID: {npcId}");
             return;
@@ -68,18 +67,26 @@ public partial class DialogueManager : Node
 
     public void AdvanceDialogue()
     {
-        if( !IsDialogueActive ) return;
+        if (!IsDialogueActive) return;
 
         _currentLineIndex++;
-        if(_currentLineIndex < _activeNpc.Dialogues.Count)
+        if (_currentLineIndex < _activeNpc.Dialogues.Count)
         {
             OnDialogueLineChanged?.Invoke(_activeNpc.Name, _activeNpc.Dialogues[_currentLineIndex]);
         }
         else
         {
+            NpcData finishedNpc = _activeNpc;
             _activeNpc = null;
             _currentLineIndex = -1;
-            OnDialogueEnded?.Invoke();
+
+            OnDialogueEnded?.Invoke(finishedNpc.Id);
+            TaskManager.Instance?.ReportProgress("talk", finishedNpc.Id);
+
+            if (!string.IsNullOrWhiteSpace(finishedNpc.GrantsTaskId))
+            {
+                TaskManager.Instance?.StartTask(finishedNpc.GrantsTaskId);
+            }
         }
     }
 }

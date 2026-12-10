@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://ca2ba2fg8g1b1"]
+
+[ext_resource type="Script" uid="uid://bo7y8gy6m6gkl" path="res://Scripts/UI/HudUI.cs" id="1_mwg1h"]
+
+[node name="HudUI" type="CanvasLayer" unique_id=305481301]
+script = ExtResource("1_mwg1h")
+
+[node name="TopLeftPanel" type="PanelContainer" parent="." unique_id=2086564560]
+custom_minimum_size = Vector2(320, 0)
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 56.0
+offset_bottom = 56.0
+
+[node name="MarginContainer" type="MarginContainer" parent="TopLeftPanel" unique_id=323972839]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TopLeftPanel/MarginContainer" unique_id=2130118566]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StatsLabel" type="Label" parent="TopLeftPanel/MarginContainer/VBoxContainer" unique_id=327934045]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 2
+
+[node name="TasksLabel" type="Label" parent="TopLeftPanel/MarginContainer/VBoxContainer" unique_id=1645823014]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="TopRightButtons" type="HBoxContainer" parent="." unique_id=636320431]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-16, 16)
+offset_transform_visual_only = false
+
+[node name="SaveButton" type="Button" parent="TopRightButtons" unique_id=1228051664]
+layout_mode = 2
+focus_mode = 0
+text = "Save"
+
+[node name="LoadButton" type="Button" parent="TopRightButtons" unique_id=1600223318]
+layout_mode = 2
+focus_mode = 0
+text = "Load"
+
+[node name="PromptLabel" type="Label" parent="." unique_id=1610632881]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -23.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -190)
+
+[node name="NotificationLabel" type="Label" parent="." unique_id=1147184954]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 16)

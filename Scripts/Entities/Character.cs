@@ -11,7 +11,7 @@ public abstract partial class Character : CharacterBody2D
 
     public void SetDisplayName(string newName)
     {
-        if(!string.IsNullOrWhiteSpace(newName))
+        if (!string.IsNullOrWhiteSpace(newName))
         {
             DisplayName = newName.Trim();
         }
@@ -19,7 +19,7 @@ public abstract partial class Character : CharacterBody2D
 
     protected void ApplyMovement(Vector2 inputDirection)
     {
-        if(inputDirection != Vector2.Zero)
+        if (inputDirection != Vector2.Zero)
         {
             FacingDirection = inputDirection.Normalized();
             Velocity = FacingDirection * MoveSpeed;
@@ -28,7 +28,7 @@ public abstract partial class Character : CharacterBody2D
         {
             Velocity = Vector2.Zero;
         }
-        
+
         MoveAndSlide();
     }
 }

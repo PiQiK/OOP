@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://drhjmmoww8idm"]
+
+[ext_resource type="Script" uid="uid://baouseu6bv6u" path="res://Scripts/World/LocationTrigger.cs" id="1_23vn5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ltxwa"]
+size = Vector2(48, 48)
+
+[node name="LocationTrigger" type="Area2D" unique_id=903192990]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("1_23vn5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1353243753]
+shape = SubResource("RectangleShape2D_ltxwa")

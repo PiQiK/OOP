@@ -1,0 +1,41 @@
+[
+  {
+    "id": "trivia_usc_motto",
+    "question": "What is the official motto of the University of San Carlos?",
+    "options": [
+      "Scientia, Virtus, Devotio",
+      "Lux in Domino",
+      "Veritas Vos Liberabit",
+      "Ora et Labora"
+    ],
+    "correctIndex": 0,
+    "explanation": "USC's motto is 'Scientia, Virtus, Devotio' — Knowledge, Virtue, Devotion.",
+    "xpReward": 100
+  },
+  {
+    "id": "trivia_bunzel",
+    "question": "Which college is primarily housed in the Lawrence Bunzel Building at USC-TC?",
+    "options": [
+      "School of Law and Governance",
+      "School of Engineering",
+      "School of Architecture, Fine Arts and Design",
+      "School of Health Care Professions"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Lawrence Bunzel Building is home to the School of Engineering and computing labs.",
+    "xpReward": 100
+  },
+  {
+    "id": "trivia_safad",
+    "question": "What does the acronym SAFAD stand for at USC Talamban Campus?",
+    "options": [
+      "School of Arts, Film and Digital Media",
+      "School of Applied Finance and Accounting Division",
+      "School of Architecture, Fine Arts and Design",
+      "Society of Academic Fellows and Designers"
+    ],
+    "correctIndex": 2,
+    "explanation": "SAFAD stands for the School of Architecture, Fine Arts and Design.",
+    "xpReward": 100
+  }
+]

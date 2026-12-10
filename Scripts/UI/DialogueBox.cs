@@ -17,7 +17,7 @@ public partial class DialogueBox : CanvasLayer
 
         _panel.Visible = false;
 
-        if( DialogueManager.Instance != null )
+        if (DialogueManager.Instance != null)
         {
             DialogueManager.Instance.OnDialogueLineChanged += ShowLine;
             DialogueManager.Instance.OnDialogueEnded += HideBox;
@@ -26,7 +26,7 @@ public partial class DialogueBox : CanvasLayer
 
     public override void _ExitTree()
     {
-        if( DialogueManager.Instance != null)
+        if (DialogueManager.Instance != null)
         {
             DialogueManager.Instance.OnDialogueLineChanged -= ShowLine;
             DialogueManager.Instance.OnDialogueEnded -= HideBox;
@@ -40,7 +40,7 @@ public partial class DialogueBox : CanvasLayer
         _panel.Visible = true;
     }
 
-    private void HideBox()
+    private void HideBox(string _npcId)
     {
         _panel.Visible = false;
     }

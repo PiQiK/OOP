@@ -11,13 +11,17 @@ config_version=5
 [application]
 
 config/name="app"
-run/main_scene="uid://ke0opechehnd"
+run/main_scene="uid://c3o1mhxypnprc"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
 
+ProgressionManager="*uid://bkowsan4nc73s"
 DialogueManager="*uid://bdw15f0i63hmx"
+TaskManager="*uid://dmidp6mev3r52"
+TriviaManager="*uid://bi1xvccgrvejn"
+SaveManager="*uid://chxnitgj5wv8b"
 
 [display]
 
@@ -64,9 +68,11 @@ Interact={
 [physics]
 
 3d/physics_engine="Jolt Physics"
+2d/default_gravity=0.0
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
