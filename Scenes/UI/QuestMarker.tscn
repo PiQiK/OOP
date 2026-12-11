@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bu60wdy2v05s8"]
+
+[ext_resource type="Script" uid="uid://cqx3dv2c3eok6" path="res://Scripts/UI/QuestMarker.cs" id="1_10vyf"]
+
+[node name="QuestMarker" type="Node2D" unique_id=2142592622]
+script = ExtResource("1_10vyf")

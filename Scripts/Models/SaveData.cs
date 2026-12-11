@@ -13,4 +13,5 @@ public class SaveData
     public List<string> AnsweredTriviaIds { get; set; } = new();
     public List<string> ActiveTaskIds { get; set; } = new();
     public List<string> CompletedTaskIds { get; set; } = new();
+    public string CurrentScenePath { get; set; } = "res://Scenes/World/CampusMap.tscn";
 }

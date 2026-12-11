@@ -2,7 +2,7 @@
   {
     "id": "task_welcome_guard",
     "title": "Campus Check-In",
-    "description": "Talk to Kuya Guard at the USC-TC Main Portal.",
+    "description": "Talk to Kuya Guard at the Bunzel Gate.",
     "objectiveType": "talk",
     "targetId": "portal_guard",
     "xpReward": 50,
@@ -10,29 +10,47 @@
   },
   {
     "id": "task_explore_bunzel",
-    "title": "Uphill Trek to Bunzel",
-    "description": "Walk uphill and discover the Bunzel Building.",
+    "title": "Enter Bunzel Building",
+    "description": "Pass through Bunzel Gate and enter the Lawrence Bunzel Building.",
     "objectiveType": "visit",
     "targetId": "bunzel_building",
     "xpReward": 100,
     "autoStart": false
   },
-  {
-    "id": "task_find_lace",
-    "title": "Lost Carolinian Gear",
-    "description": "Find and collect the lost USC ID Lace on campus.",
+ {
+    "id": "task_find_sword",
+    "title": "Lost Carolinian Sword",
+    "description": "Find and collect the misplaced sword inside the Bunzel Building.",
     "objectiveType": "collect",
-    "targetId": "usc_id_lace",
+    "targetId": "campus_sword",
     "xpReward": 120,
     "autoStart": false
   },
   {
+    "id": "task_visit_canteen",
+    "title": "Canteen Break",
+    "description": "Visit the Bunzel Canteen and say hi to Ate at the stalls.",
+    "objectiveType": "talk",
+    "targetId": "canteen_vendor",
+    "xpReward": 80,
+    "autoStart": true
+  },
+  {
     "id": "task_campus_trivia",
     "title": "Carolinian Scholar",
-    "description": "Answer the USC Founding trivia correctly at a Trivia Kiosk.",
+    "description": "Answer the USC Motto trivia correctly at a Trivia Kiosk.",
     "objectiveType": "trivia",
     "targetId": "trivia_usc_motto",
     "xpReward": 150,
     "autoStart": true
+  },
+  {
+    "id": "task_bunzel_trivia",
+    "title": "Bunzel Expert",
+    "description": "Answer the Lawrence Bunzel Building trivia at the lobby kiosk.",
+    "objectiveType": "trivia",
+    "targetId": "trivia_bunzel",
+    "xpReward": 120,
+    "autoStart": false
   }
 ]

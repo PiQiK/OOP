@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cfbpq5hcmqvqf"]
+
+[ext_resource type="Script" uid="uid://c0sj54ckjoscp" path="res://Scripts/World/ZonePortal.cs" id="1_v8au5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ltxwa"]
+resource_local_to_scene = true
+size = Vector2(64, 16)
+
+[node name="ZonePortal" type="Area2D" unique_id=613079773]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("1_v8au5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=764852946]
+shape = SubResource("RectangleShape2D_ltxwa")
+one_way_collision_margin = 5.0

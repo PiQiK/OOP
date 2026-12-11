@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://d1kw4in66heas"]
+
+[ext_resource type="Script" uid="uid://gpow250cw0sl" path="res://Scripts/UI/ProximityLabel.cs" id="1_t83w2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ltxwa"]
+radius = 42.0
+
+[node name="ProximityLabel" type="Area2D" unique_id=213897324]
+script = ExtResource("1_t83w2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1204037532]
+shape = SubResource("CircleShape2D_ltxwa")

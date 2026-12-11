@@ -1,20 +1,32 @@
 [
-    {
-        "id": "portal_guard",
-        "name": "Kuya Guard",
-        "dialogues":
-        [
-            "Good morning! Welcome to USC Talamban Campus.",
-            "Make sure your student ID is visible."
-        ]
-    },
-    {
-        "id": "bunzel_student",
-        "name": "Engineering Student",
-        "dialogues": 
-        [
-            "Whew, that walk up to Bunzel never gets any easier.",
-            "Are you here for the OOP project showcase?"
-        ]
-    }
+  {
+    "id": "portal_guard",
+    "name": "Kuya Guard",
+    "dialogues": [
+      "Good morning! Welcome to USC Talamban Campus.",
+      "Make sure your student ID is visible before heading past Bunzel Gate.",
+      "Head straight inside the Lawrence Bunzel Building—the Engineering students are waiting for you."
+    ],
+    "grantsTaskId": "task_explore_bunzel"
+  },
+  {
+    "id": "bunzel_student",
+    "name": "Engineering Student",
+    "dialogues": [
+      "Welcome to the Bunzel lobby! Are you here for the OOP project showcase?",
+      "By the way, I misplaced my prop sword somewhere around here earlier.",
+      "Could you help me find it? You can also grab snacks over at the Bunzel Canteen or try the Trivia Kiosk."
+    ],
+    "grantsTaskId": "task_find_sword"
+  },
+  {
+    "id": "canteen_vendor",
+    "name": "Ate at Bunzel Canteen",
+    "dialogues": [
+      "Maayong buntag! Welcome to the Bunzel Canteen.",
+      "Take a quick break—long walks around TC will wear you out!",
+      "If you want extra XP, don't forget to test your knowledge at the Bunzel Trivia Kiosk back in the lobby."
+    ],
+    "grantsTaskId": "task_bunzel_trivia"
+  }
 ]

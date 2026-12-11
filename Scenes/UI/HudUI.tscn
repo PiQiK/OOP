@@ -2,15 +2,24 @@
 
 [ext_resource type="Script" uid="uid://bo7y8gy6m6gkl" path="res://Scripts/UI/HudUI.cs" id="1_mwg1h"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.08, 0.09, 0.12, 0.78)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
 [node name="HudUI" type="CanvasLayer" unique_id=305481301]
 script = ExtResource("1_mwg1h")
 
 [node name="TopLeftPanel" type="PanelContainer" parent="." unique_id=2086564560]
-custom_minimum_size = Vector2(320, 0)
+custom_minimum_size = Vector2(300, 0)
 offset_left = 16.0
 offset_top = 16.0
-offset_right = 56.0
+offset_right = 316.0
 offset_bottom = 56.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
 
 [node name="MarginContainer" type="MarginContainer" parent="TopLeftPanel" unique_id=323972839]
 layout_mode = 2
@@ -24,7 +33,6 @@ layout_mode = 2
 theme_override_constants/separation = 8
 
 [node name="StatsLabel" type="Label" parent="TopLeftPanel/MarginContainer/VBoxContainer" unique_id=327934045]
-custom_maximum_size = Vector2(0, 0)
 layout_mode = 2
 
 [node name="TasksLabel" type="Label" parent="TopLeftPanel/MarginContainer/VBoxContainer" unique_id=1645823014]
@@ -36,12 +44,13 @@ autowrap_mode = 2
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -40.0
-offset_bottom = 40.0
+offset_left = -136.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 52.0
 grow_horizontal = 0
-offset_transform_enabled = true
-offset_transform_position = Vector2(-16, 16)
-offset_transform_visual_only = false
+theme_override_constants/separation = 8
+alignment = 2
 
 [node name="SaveButton" type="Button" parent="TopRightButtons" unique_id=1228051664]
 layout_mode = 2
@@ -54,25 +63,29 @@ focus_mode = 0
 text = "Load"
 
 [node name="PromptLabel" type="Label" parent="." unique_id=1610632881]
-anchors_preset = 7
-anchor_left = 0.5
+anchors_preset = 12
 anchor_top = 1.0
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -20.0
-offset_top = -23.0
-offset_right = 20.0
+offset_top = -56.0
+offset_bottom = -24.0
 grow_horizontal = 2
 grow_vertical = 0
-size_flags_horizontal = 4
-offset_transform_enabled = true
-offset_transform_position = Vector2(0, -190)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="NotificationLabel" type="Label" parent="." unique_id=1147184954]
 anchors_preset = 10
 anchor_right = 1.0
-offset_bottom = 23.0
+offset_top = 16.0
+offset_bottom = 48.0
 grow_horizontal = 2
-size_flags_horizontal = 4
-offset_transform_enabled = true
-offset_transform_position = Vector2(0, 16)
+theme_override_colors/font_color = Color(1, 0.9, 0.4, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1

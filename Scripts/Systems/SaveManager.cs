@@ -36,7 +36,8 @@ public partial class SaveManager : Node
             DiscoveredLocations = ProgressionManager.Instance?.DiscoveredLocations.ToList() ?? new(),
             AnsweredTriviaIds = ProgressionManager.Instance?.AnsweredTriviaIds.ToList() ?? new(),
             ActiveTaskIds = TaskManager.Instance?.ActiveTaskIds.ToList() ?? new(),
-            CompletedTaskIds = TaskManager.Instance?.CompletedTaskIds.ToList() ?? new()
+            CompletedTaskIds = TaskManager.Instance?.CompletedTaskIds.ToList() ?? new(),
+            CurrentScenePath = GetTree().CurrentScene?.SceneFilePath ?? "res://Scenes/World/CampusMap.tscn"
         };
 
         var options = new JsonSerializerOptions { WriteIndented = true };
@@ -66,12 +67,19 @@ public partial class SaveManager : Node
         var data = JsonSerializer.Deserialize<SaveData>(json);
         if (data == null) return false;
 
-        var player = GetTree().GetFirstNodeInGroup("player") as Player;
-        if (player != null)
-        {
-            player.SetDisplayName(data.PlayerName);
-            player.GlobalPosition = new Vector2(data.PlayerX, data.PlayerY);
-        }
+        // Inside LoadGame(), replace the player positioning block with:
+string currentPath = GetTree().CurrentScene?.SceneFilePath ?? string.Empty;
+Vector2 savedPos = new Vector2(data.PlayerX, data.PlayerY);
+
+if (!string.IsNullOrWhiteSpace(data.CurrentScenePath) && data.CurrentScenePath != currentPath)
+{
+    SceneManager.Instance?.LoadSavedZone(data.CurrentScenePath, savedPos, data.PlayerName);
+}
+else if (GetTree().GetFirstNodeInGroup("player") is Player player)
+{
+    player.SetDisplayName(data.PlayerName);
+    player.GlobalPosition = savedPos;
+}
 
         ProgressionManager.Instance?.LoadState(
             data.Xp,

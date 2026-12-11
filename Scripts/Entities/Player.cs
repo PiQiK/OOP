@@ -29,7 +29,8 @@ public partial class Player : Character
     {
         bool isUiLocked =
             (DialogueManager.Instance != null && DialogueManager.Instance.IsDialogueActive) ||
-            (TriviaManager.Instance != null && TriviaManager.Instance.IsTriviaActive);
+            (TriviaManager.Instance != null && TriviaManager.Instance.IsTriviaActive) ||
+            (SceneManager.Instance != null && SceneManager.Instance.IsTransitioning);
 
         if (isUiLocked)
         {

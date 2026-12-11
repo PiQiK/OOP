@@ -22,6 +22,7 @@ DialogueManager="*uid://bdw15f0i63hmx"
 TaskManager="*uid://dmidp6mev3r52"
 TriviaManager="*uid://bi1xvccgrvejn"
 SaveManager="*uid://chxnitgj5wv8b"
+SceneManager="*uid://06lgr42lhr3v"
 
 [display]
 

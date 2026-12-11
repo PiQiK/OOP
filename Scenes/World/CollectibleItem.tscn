@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://s030i0ottcyd"]
 
 [ext_resource type="Script" uid="uid://basrujs5xux6q" path="res://Scripts/World/CollectibleItem.cs" id="1_glxja"]
-[ext_resource type="Texture2D" uid="uid://cnr54ybm0r7d2" path="res://Tilesets/pixelquest16-july-2025-cave.png" id="2_6gq4a"]
+[ext_resource type="Texture2D" uid="uid://b0s10qxrr83lm" path="res://Tilesets/weapons.png" id="2_glxja"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pft2v"]
 size = Vector2(14, 14)
@@ -12,9 +12,9 @@ collision_mask = 0
 script = ExtResource("1_glxja")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1485165040]
-texture = ExtResource("2_6gq4a")
+texture = ExtResource("2_glxja")
 region_enabled = true
-region_rect = Rect2(80, 16, 16, 16)
+region_rect = Rect2(32, 64, 16, 16)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=289633723]
 shape = SubResource("RectangleShape2D_pft2v")

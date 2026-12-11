@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://br01tulb32b1l"]
 
 [ext_resource type="Script" uid="uid://cr48sdvu1g6hb" path="res://Scripts/World/TriviaKiosk.cs" id="1_dovkg"]
-[ext_resource type="Texture2D" uid="uid://c3ib3djjjnswb" path="res://Tilesets/basictiles.png" id="2_ltyhb"]
+[ext_resource type="Texture2D" uid="uid://cf4frm7qmpcgh" path="res://Tilesets/basictiles.png" id="2_ltyhb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ltxwa"]
 size = Vector2(16, 16)

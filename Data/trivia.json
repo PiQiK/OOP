@@ -26,6 +26,32 @@
     "xpReward": 100
   },
   {
+    "id": "trivia_oop_poly",
+    "question": "Which OOP principle lets Player call Interact() on NPCs, Items, and Trivia Kiosks the same way?",
+    "options": [
+      "Compilation",
+      "Polymorphism",
+      "Fragmentation",
+      "Recursion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polymorphism via the IInteractable interface lets different world objects respond to one Interact() call.",
+    "xpReward": 100
+  },
+  {
+    "id": "trivia_oop_encap",
+    "question": "What OOP principle protects an object's internal data using private fields and public methods?",
+    "options": [
+      "Encapsulation",
+      "Overloading",
+      "Serialization",
+      "Threading"
+    ],
+    "correctIndex": 0,
+    "explanation": "Encapsulation hides internal state and exposes only controlled methods and properties.",
+    "xpReward": 100
+  },
+  {
     "id": "trivia_safad",
     "question": "What does the acronym SAFAD stand for at USC Talamban Campus?",
     "options": [

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://debccmfx53o7y"]
 
 [ext_resource type="Script" uid="uid://cs1crnr4wiion" path="res://Scripts/Entities/Player.cs" id="1_v402d"]
-[ext_resource type="Texture2D" uid="uid://dtfxngunh1bow" path="res://Tilesets/characters.png" id="2_v402d"]
+[ext_resource type="Texture2D" uid="uid://m5jywe55cduf" path="res://Tilesets/characters.png" id="2_v402d"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v402d"]
 atlas = ExtResource("2_v402d")
@@ -123,7 +123,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ltxwa"]
-size = Vector2(12, 8)
+size = Vector2(14, 8)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ltxwa"]
 radius = 18.0
@@ -135,12 +135,14 @@ motion_mode = 1
 script = ExtResource("1_v402d")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=871565365]
+scale = Vector2(1.3, 1.3)
 sprite_frames = SubResource("SpriteFrames_ltxwa")
 animation = &"walk_down"
-frame = 1
+frame = 3
+frame_progress = 0.9029634
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=836282152]
-position = Vector2(0, 4)
+position = Vector2(0, 5)
 shape = SubResource("RectangleShape2D_ltxwa")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1569595470]
